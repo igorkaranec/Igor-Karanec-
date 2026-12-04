@@ -1,0 +1,747 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #4652df;
+    font-family: "Open Sans", Arial, sans-serif;
+    color: #fff;
+}
+
+.vr {
+    width: 100%;
+    padding: 40px 0 0;
+    background-color: #4652df;
+    display: flex;
+    justify-content: center;
+}
+
+.lspe {
+    width: 80%;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+.ie {
+    width: 65%;
+}
+
+.ie img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.grid6 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    width: 60%;
+    margin-left: -25%;
+    margin-top: 250px;
+    position: relative;
+    z-index: 2;
+}
+
+.grid6 h2 {
+    grid-column: 1 / 4;
+    background-color: #4652df;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 2.4rem;
+    padding: 25px 20px;
+    margin: 0;
+    border-radius: 15px;
+    white-space: nowrap;
+}
+
+.pe {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    background: #ffffff;
+    padding: 15px 12px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    aspect-ratio: 1 / 1;
+}
+
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    background-color: #ffae00;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon-circle img {
+    width: 55%;
+    height: 55%;
+    object-fit: contain;
+    display: block;
+}
+
+.pe p {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.9rem;
+    color: #4652df;
+    font-weight: 700;
+}
+
+.freepik {
+    grid-column: 1 / 4;
+    margin: 0;
+    color: white;
+    font-size: 12px;
+    text-align: right;
+}
+
+.freepik a {
+    color: white;
+}
+
+.hero {
+    padding: 60px 20px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 47px;
+    line-height: 1.1;
+    max-width: 740px;
+    margin: 0 auto 24px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.5;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.cards-wrap {
+    position: relative;
+    margin-top: 48px;
+}
+
+.cards-wrap::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 16%;
+    bottom: 17%;
+    background: #f9b200;
+}
+
+.cards {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+    width: 80%;
+    max-width: 920px;
+    margin: 0 auto;
+}
+
+.card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 18px 18px 22px;
+    min-height: 204px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 7px 17px rgba(0, 0, 0, 0.18);
+}
+
+.card h3 {
+    margin: 0 0 14px;
+    font-size: 22px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #4652df;
+}
+
+.card p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #888;
+}
+
+.card a {
+    margin-top: auto;
+    align-self: flex-end;
+    color: #2f5bea;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.stats-section {
+    padding: 110px 20px 130px;
+}
+
+.stats-inner {
+    max-width: 870px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px 47px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.stat strong {
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 67px;
+    line-height: 1;
+    text-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.stat span {
+    display: block;
+    margin-top: 26px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.promo h2 {
+    margin: 0 0 24px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+.promo p {
+    margin: 0 0 36px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.btn {
+    display: inline-block;
+    background: #f9b200;
+    color: #4652df;
+    font-size: 17px;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 18px 47px;
+    border-radius: 50px;
+}
+
+@media (max-width: 700px) {
+    .cards {
+        grid-template-columns: 1fr;
+        width: 90%;
+    }
+
+    .cards-wrap::before {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .lspe {
+        flex-direction: column;
+    }
+
+    .ie {
+        width: 100%;
+    }
+
+    .grid6 {
+        width: 100%;
+        margin: 20px 0 0;
+    }
+
+    .grid6 h2 {
+        font-size: 1.6rem;
+        white-space: normal;
+    }
+
+    .stats-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+.img-note {
+    margin: 0;
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+}
+
+.img-note a {
+    color: inherit;
+}
+
+.img-note.left {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.partners {
+    padding: 110px 20px 0;
+    text-align: center;
+}
+
+.partners h2 {
+    margin: 0 0 14px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.partners-text {
+    max-width: 520px;
+    margin: 0 auto 50px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.partner-cards {
+    width: 80%;
+    max-width: 920px;
+    margin: 0 auto 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.partner-card {
+    background: #fff;
+    color: #222;
+    border-radius: 14px;
+    padding: 12px 12px 20px;
+    box-shadow: 0 7px 17px rgba(0, 0, 0, 0.18);
+}
+
+.partner-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.partner-card h3 {
+    margin: 18px 0 10px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.partner-card p {
+    margin: 0 0 14px;
+    font-size: 13px;
+    font-style: italic;
+    line-height: 1.5;
+    color: #555;
+}
+
+.partner-card a {
+    color: #222;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-decoration: underline;
+}
+
+.mission {
+    background: linear-gradient(to bottom, #4652df 50%, #fff 50%);
+    padding: 60px 0 90px;
+}
+
+.mission-inner {
+    width: 80%;
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-end;
+}
+
+.mission-card {
+    width: 50%;
+    background: #fff;
+    color: #333;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    position: relative;
+    z-index: 2;
+    margin-bottom: -40px;
+}
+
+.mission-card h2 {
+    margin: 0 0 20px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #111;
+}
+
+.mission-card p {
+    margin: 0 0 20px;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.mission-card .btn {
+    font-size: 12px;
+    padding: 12px 34px;
+}
+
+.mission-photo {
+    position: relative;
+    width: 60%;
+    margin-left: -10%;
+}
+
+.orange-circle {
+    position: absolute;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    background-color: #ffae00;
+    top: 4%;
+    left: -4%;
+}
+
+.mission-photo img {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.team {
+    background: #fff;
+    color: #555;
+    padding: 70px 0 80px;
+}
+
+.team-inner {
+    width: 80%;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.person {
+    display: grid;
+    grid-template-columns: 1fr 130px 1fr;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.person img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #ffae00;
+    display: block;
+}
+
+.person:nth-child(1) img {
+    object-position: 66% 10%;
+    object-view-box: inset(0 14% 40% 46%);
+}
+
+.person:nth-child(2) img {
+    object-position: 30% 10%;
+    object-view-box: inset(0 50.6% 42.6% 11.1%);
+}
+
+.person:nth-child(3) img {
+    object-position: 38% 10%;
+    object-view-box: inset(0 42.7% 36% 14.7%);
+}
+
+.person-text h4 {
+    margin: 0 0 8px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #4652df;
+}
+
+.person-text p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.person-text.right {
+    text-align: right;
+}
+
+.twitter {
+    width: 36px;
+    fill: #4652df;
+}
+
+.twitter.tw-left {
+    justify-self: end;
+}
+
+.quote {
+    padding: 50px 20px 40px;
+    text-align: center;
+}
+
+.quote-mark {
+    font-family: "Montserrat", sans-serif;
+    font-size: 110px;
+    font-weight: 700;
+    line-height: 0.8;
+    color: #f9b200;
+    margin-bottom: 10px;
+}
+
+.quote-photo {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto -95px;
+    position: relative;
+    z-index: 2;
+}
+
+.quote-card {
+    background: #fff;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 130px 50px 50px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.quote-card p {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #4652df;
+}
+
+.quote-author {
+    margin: 30px 0 14px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.contact {
+    background: #fff;
+    color: #222;
+    padding: 60px 0 40px;
+}
+
+.contact-inner {
+    width: 80%;
+    max-width: 920px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.contact-inner img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+}
+
+.contact h2 {
+    margin: 0 0 24px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    color: #111;
+}
+
+.contact label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 12px;
+}
+
+.contact label.inline {
+    display: inline;
+}
+
+.contact input[type="text"],
+.contact input[type="email"],
+.contact textarea {
+    width: 100%;
+    border: 0;
+    border-bottom: 1px solid #ccc;
+    padding: 8px 0;
+    margin-bottom: 20px;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+.contact textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+.checkbox-row {
+    margin-bottom: 18px;
+    font-size: 11px;
+}
+
+.checkbox-row a {
+    color: #2f5bea;
+}
+
+.submit {
+    width: 100%;
+    background: #4652df;
+    color: #fff;
+    border: 0;
+    border-radius: 8px;
+    padding: 14px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.info-cards {
+    width: 80%;
+    max-width: 920px;
+    margin: 50px auto 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.info-card {
+    background: #4652df;
+    color: #fff;
+    border-radius: 10px;
+    padding: 20px 22px;
+}
+
+.info-card h3 {
+    margin: 0 0 14px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.info-card p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.contact .img-note {
+    color: #333;
+}
+
+.footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.footer p {
+    margin: 0 auto 40px;
+    max-width: 300px;
+}
+
+.footer a {
+    color: #fff;
+}
+
+@media (max-width: 700px) {
+
+    .partner-cards,
+    .info-cards,
+    .contact-inner {
+        grid-template-columns: 1fr;
+    }
+
+    .mission {
+        background: #4652df;
+    }
+
+    .mission-inner {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .mission-card {
+        width: 100%;
+        margin: 20px 0 0;
+    }
+
+    .mission-photo {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .person {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+    }
+
+    .person-text.right {
+        text-align: center;
+    }
+
+    .quote-card {
+        padding: 120px 20px 30px;
+    }
+
+    .quote-card p {
+        font-size: 20px;
+    }
+}
