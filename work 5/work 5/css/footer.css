@@ -1,0 +1,39 @@
+.footer {
+  padding: 10px 0;
+  background-color: #363535;
+  margin-bottom: 0;
+}
+
+.footer-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 440px;
+  margin: 25px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.footer-box p {
+  color: white;
+  font-size: 14px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.footer-box p:first-of-type {
+  padding-bottom: 50px;
+}
+
+.footer-box p:last-of-type {
+  font-size: 13px;
+}
+
+.footer-box p a {
+  color: #ff9800;
+}
+
+@media (max-width: 600px) {
+  .footer-box p:first-of-type {
+    padding-bottom: 20px;
+  }
+}

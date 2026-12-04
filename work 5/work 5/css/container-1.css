@@ -1,0 +1,89 @@
+.container-1 {
+  min-height: 700px;
+  background: url('../imgs/container-1/hero.jpg') center / cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.container-1 .main-content {
+  padding-left: 190px;
+}
+
+.container-1 .subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.container-1 .big {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 96px;
+  font-weight: 800;
+  line-height: .9;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  margin: 10px 0;
+}
+
+.container-1 .title .freepik {
+  font-size: 12px;
+  margin: 0;
+}
+
+.container-1 .info {
+  margin-top: 80px;
+  display: flex;
+  gap: 40px;
+}
+
+.container-1 .info-col {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.container-1 .info .label {
+  margin-bottom: 14px;
+  line-height: 1.2;
+}
+
+.container-1 .info .phone {
+  color: #111;
+  text-decoration: none;
+  border-bottom: 2px solid #ff9800;
+}
+
+@media (max-width: 900px) {
+  .container-1 {
+    min-height: 0;
+    padding: 60px 0;
+    background: linear-gradient(rgba(255, 255, 255, .8), rgba(255, 255, 255, .8)), url('../imgs/container-1/hero.jpg') left center / cover no-repeat;
+  }
+
+  .container-1 .main-content {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0 20px;
+  }
+
+  .container-1 .info {
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container-1 .subtitle {
+    font-size: 18px;
+    letter-spacing: 5px;
+  }
+
+  .container-1 .big {
+    font-size: 56px;
+  }
+
+  .container-1 .info {
+    flex-direction: column;
+    gap: 28px;
+  }
+}

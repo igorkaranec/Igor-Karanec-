@@ -1,0 +1,79 @@
+.container-5 {
+  background: #f2f2f2;
+  height: 506px;
+  padding: 0;
+  position: relative;
+}
+
+.baker-grid {
+  position: relative;
+  width: 560px;
+  height: 506px;
+  margin: 0 auto;
+}
+
+.baker-grid h2 {
+  position: absolute;
+  top: 64px;
+  left: 0;
+  font-size: 36px;
+  line-height: 1.08;
+  margin: 0;
+}
+
+.baker-grid .bread {
+  position: absolute;
+  top: 44px;
+  left: 295px;
+  width: 265px;
+  height: 390px;
+  object-fit: cover;
+}
+
+.baker-grid .baker {
+  position: absolute;
+  top: 264px;
+  left: 0;
+  width: 265px;
+  height: 288px;
+  object-fit: cover;
+  z-index: 2;
+}
+
+/* вузькі екрани: усе складається в колонку, фото йдуть вниз */
+@media (max-width: 620px) {
+  .container-5 {
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .baker-grid {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .baker-grid h2,
+  .baker-grid .bread,
+  .baker-grid .baker {
+    position: static;
+  }
+
+  .baker-grid h2 {
+    align-self: flex-start;
+    font-size: 32px;
+  }
+
+  .baker-grid .bread {
+    width: 265px;
+    height: 390px;
+  }
+
+  .baker-grid .baker {
+    width: 265px;
+    height: 288px;
+  }
+}

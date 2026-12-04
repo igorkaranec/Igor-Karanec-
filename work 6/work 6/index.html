@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Forefathers — a pronounced web agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Gloock&family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <main class="hero" id="top">
+    <header class="bar">
+      <nav class="menu" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#stories">Short Stories</a>
+        <a href="#goods">Goods</a>
+        <a href="#project" class="hire">Hire us</a>
+      </nav>
+      <a class="seal" href="#top" aria-label="Forefathers home"><img src="./images/logo.svg" alt=""></a>
+      <a class="cta" href="#project">Start a project</a>
+    </header>
+
+    <h1 class="title"><span>FOREFATHERS</span></h1>
+    <p class="tagline">A pronounced web agency <span class="star" aria-hidden="true">★</span> Building for the modern
+      demand</p>
+
+    <div class="base">
+      <p class="intro">We’re Forefathers Group, an agency of fortuitous gentlemen carving a path through the digital
+        landscape with knowledge and determination.</p>
+
+      <a class="dial" href="#work" aria-label="Scroll to work">
+        <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+          <defs>
+            <path id="c" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" />
+          </defs>
+          <text letter-spacing="3">
+            <textPath href="#c" textLength="486" lengthAdjust="spacing">THE NEW DESIGN FRONTIER </textPath>
+          </text>
+        </svg>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="#fbf9f4" stroke-width="1.6" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v18M5 14l7 7 7-7" />
+        </svg>
+      </a>
+
+      <div class="emblems"><img src="./images/home-hero-emblems.png"
+          alt="Forefathers Global Publications, established July 4th, 2011"></div>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var h = document.querySelector('.title'), s = h.firstElementChild;
+      function fit() {
+        h.style.fontSize = '100px';
+        var w = s.getBoundingClientRect().width;
+        if (w) h.style.fontSize = (100 * h.clientWidth / w * 0.985) + 'px';
+      }
+      fit();
+      addEventListener('resize', fit);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    })();
+  </script>
+</body>
+
+</html>

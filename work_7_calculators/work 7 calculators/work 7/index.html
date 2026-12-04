@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Онлайн калькулятори</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <header class="top">
+    <h1>Онлайн калькулятори</h1>
+    <p>Площа трикутника та числові перевірки. Введіть дані й натисніть «Обчислити».</p>
+  </header>
+
+  <main class="grid">
+
+    <section class="card">
+      <h2>Завдання 1. Формула Герона</h2>
+      <p class="hint">Площа за трьома сторонами.</p>
+      <form id="heron" novalidate>
+        <label>Сторона a <input name="a" type="number" step="any" min="0" required></label>
+        <label>Сторона b <input name="b" type="number" step="any" min="0" required></label>
+        <label>Сторона c <input name="c" type="number" step="any" min="0" required></label>
+        <button type="submit">Обчислити</button>
+        <output class="result" aria-live="polite"></output>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Завдання 2. Дві сторони й кут</h2>
+      <p class="hint">Площа за двома сторонами та кутом між ними (у градусах).</p>
+      <form id="sas" novalidate>
+        <label>Сторона a <input name="a" type="number" step="any" min="0" required></label>
+        <label>Сторона b <input name="b" type="number" step="any" min="0" required></label>
+        <label>Кут між ними, ° <input name="angle" type="number" step="any" min="0" max="180" required></label>
+        <button type="submit">Обчислити</button>
+        <output class="result" aria-live="polite"></output>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Завдання 3. Сторона й висота</h2>
+      <p class="hint">Площа за стороною та висотою, проведеною до неї.</p>
+      <form id="base-height-1" class="base-height" novalidate>
+        <label>Сторона <input name="base" type="number" step="any" min="0" required></label>
+        <label>Висота <input name="height" type="number" step="any" min="0" required></label>
+        <button type="submit">Обчислити</button>
+        <output class="result" aria-live="polite"></output>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Завдання 4. Сторона й висота</h2>
+      <p class="hint">Умова збігається із завданням 3, тому формула та сама.</p>
+      <form id="base-height-2" class="base-height" novalidate>
+        <label>Сторона <input name="base" type="number" step="any" min="0" required></label>
+        <label>Висота <input name="height" type="number" step="any" min="0" required></label>
+        <button type="submit">Обчислити</button>
+        <output class="result" aria-live="polite"></output>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Завдання 5. Сторони й радіус описаного кола</h2>
+      <p class="hint">Площа за формулою S = abc / 4R.</p>
+      <form id="circum" novalidate>
+        <label>Сторона a <input name="a" type="number" step="any" min="0" required></label>
+        <label>Сторона b <input name="b" type="number" step="any" min="0" required></label>
+        <label>Сторона c <input name="c" type="number" step="any" min="0" required></label>
+        <label>Радіус R <input name="r" type="number" step="any" min="0" required></label>
+        <button type="submit">Обчислити</button>
+        <output class="result" aria-live="polite"></output>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Завдання 6. Паліндром</h2>
+      <p class="hint">Чи читається число однаково в обидва боки.</p>
+      <form id="palindrome" novalidate>
+        <label>Число <input name="value" type="text" inputmode="numeric" autocomplete="off" required></label>
+        <button type="submit">Перевірити</button>
+        <output class="result" aria-live="polite"></output>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Завдання 7. Анаграма</h2>
+      <p class="hint">Чи можна з усіх букв першого слова скласти друге.</p>
+      <form id="anagram" novalidate>
+        <label>Перше слово <input name="first" type="text" autocomplete="off" required></label>
+        <label>Друге слово <input name="second" type="text" autocomplete="off" required></label>
+        <button type="submit">Перевірити</button>
+        <output class="result" aria-live="polite"></output>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Завдання 8. Число Фібоначчі за номером</h2>
+      <p class="hint">Послідовність: 1, 1, 2, 3, 5, 8, 13… Номер від 1 до 10000.</p>
+      <form id="fib-nth" novalidate>
+        <label>Номер у послідовності <input name="n" type="number" step="1" min="1" max="10000" required></label>
+        <button type="submit">Обчислити</button>
+        <output class="result" aria-live="polite"></output>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Завдання 9. Чи є число Фібоначчі</h2>
+      <p class="hint">Перевірка належності числа до послідовності.</p>
+      <form id="fib-check" novalidate>
+        <label>Число <input name="value" type="text" inputmode="numeric" autocomplete="off" required></label>
+        <button type="submit">Перевірити</button>
+        <output class="result" aria-live="polite"></output>
+      </form>
+    </section>
+
+  </main>
+
+  <script src="./js/utils.js"></script>
+  <script src="./js/triangle.js"></script>
+  <script src="./js/numbers.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+.container-6 {
+  background: #fff;
+  padding: 111px 0 50px;
+}
+
+.text-container {
+  max-width: 560px;
+  margin: auto;
+  padding: 0;
+}
+
+.text-container h3 {
+  font-size: 20px;
+  margin: 0 0 25px;
+}
+
+.text-container p {
+  font-size: 12px;
+  line-height: 2;
+  color: #222;
+}
+
+.span-in-text {
+  color: #111;
+  text-decoration: underline;
+}
+
+.text-container .freepik {
+  font-size: 11px;
+  margin: 25px 0;
+}
+
+.text-container .button-2 {
+  padding: 10px 40px;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+@media (max-width: 620px) {
+  .container-6 {
+    padding: 40px 0 50px;
+  }
+
+  .text-container {
+    padding: 0 20px;
+  }
+}

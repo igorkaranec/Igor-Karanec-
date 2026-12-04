@@ -1,0 +1,80 @@
+.container-3 {
+  background: #000;
+  display: flex;
+  align-items: center;
+  min-height: 500px;
+  color: #fff;
+}
+
+.container-3 .photo-content {
+  flex: 1 1 0;
+  min-width: 0;
+  align-self: stretch;
+  display: flex;
+}
+
+.container-3 .photo-content img {
+  flex: 1;
+  min-width: 0;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+.container-3 .text-content {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 40px 60px 40px 40px;
+  max-width: 520px;
+}
+
+.container-3 h2 {
+  font-size: 40px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.container-3 p {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.container-3 .freepik,
+.container-3 .freepik a {
+  color: #fff;
+  font-size: 13px;
+}
+
+.container-3 .button-1 {
+  margin-top: 15px;
+  padding: 12px 40px;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .container-3 {
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
+  }
+
+  .container-3 .photo-content {
+    flex: none;
+  }
+
+  .container-3 .photo-content img {
+    height: 320px;
+  }
+
+  .container-3 .text-content {
+    flex: none;
+    max-width: none;
+    padding: 40px 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container-3 h2 {
+    font-size: 30px;
+  }
+}

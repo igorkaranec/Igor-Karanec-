@@ -1,0 +1,30 @@
+header {
+  height: 60px;
+  background: #fff;
+}
+
+header div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 5px;
+}
+
+header img {
+  height: 40px;
+}
+
+header img:first-child:hover {
+  cursor: pointer;
+}
+
+header img:last-child:hover {
+  cursor: pointer;
+  filter: brightness(0) saturate(100%) invert(66%) sepia(93%) saturate(1165%) hue-rotate(337deg) brightness(97%) contrast(96%);
+}
+
+@media (max-width: 600px) {
+  header div {
+    padding: 10px 20px;
+  }
+}
