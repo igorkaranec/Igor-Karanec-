@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Записка з вирізок</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <header class="studio">
+    <h1>Записка з вирізок</h1>
+    <p class="lead">Введіть текст, і кожна літера стане клаптиком із газети.</p>
+    <label class="sr-only" for="source">Текст записки</label>
+    <textarea id="source" rows="3" maxlength="1000" placeholder="Напишіть щось таємниче…"></textarea>
+    <div class="actions">
+      <button id="convert" type="button">Перетворити</button>
+      <button id="clear" type="button" class="ghost">Очистити</button>
+    </div>
+    <p id="status" aria-live="polite">Ctrl + Enter — швидке перетворення</p>
+  </header>
+
+  <main class="paper">
+    <div id="note" role="img" aria-label="Записка з вирізаних літер"></div>
+  </main>
+
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
