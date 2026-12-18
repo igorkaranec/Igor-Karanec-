@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOIR — Perfume Collection</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Manrope:wght@400;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./extra.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a class="logo main" href="#top">
+      <span style="--delay: 0.1s">N</span>
+      <span style="--delay: 0.2s" class="color">O</span>
+      <span style="--delay: 0.3s" class="color">I</span>
+      <span style="--delay: 0.4s">R</span>
+    </a>
+
+    <nav class="navlinks" id="navlinks">
+      <a href="#collection"><span>Колекція</span></a>
+      <a href="#story"><span>Наша історія</span></a>
+      <a href="#contacts"><span>Контакти</span></a>
+    </nav>
+
+    <div class="navright">
+      <span>UA / EN</span>
+      <span>Кошик ( <span id="cartCount">0</span> )</span>
+      <button class="menu" id="menuBtn">☰</button>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <div style="--delay: 0.05s" class="eyebrow">Парфумерія поза часом · № 01</div>
+      <h1 style="--delay: 0.1s">Аромат<br>твоєї <em>історії.</em></h1>
+      <p style="--delay: 0.15s">Нішеві аромати, створені для тих, хто не прагне бути схожим на інших. Сміливі ноти.
+        Тиха розкіш. Незабутній слід.</p>
+      <div style="--delay: 0.2s" class="btn-wrapper">
+        <a class="btn" href="#collection">Відкрити колекцію</a>
+        <a class="btn ghost" href="#story">Наша філософія</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="glow"></div>
+      <div class="reflection"></div>
+      <img src="./bottle-1.png" alt="Ascenta Rose Lune" />
+      <div class="art-caption-wrapper">
+        <div class="art-caption" style="--ch-count: 32">The signature collection · 2026</div>
+      </div>
+    </div>
+
+    <div class="hero-bottom">
+      <span><span class="scroll-line"></span>Гортайте вниз</span>
+      <span>Нова колекція 2026</span>
+    </div>
+  </section>
+
+  <section class="section collection" id="collection">
+    <div class="section-head">
+      <h2>Наша колекція</h2>
+      <p>Чотири позиції, які варто мати у себе. Натисни на картку, щоб додати її до кошика.</p>
+    </div>
+
+    <div class="products">
+      <div class="product" data-name="Rose Lune">
+        <div class="product-visual">
+          <img src="./bottle-1.png" alt="Rose Lune">
+        </div>
+        <div class="product-info">
+          <small>Жіночий · 50 мл</small>
+          <h3>Rose Lune</h3>
+          <p>Ніжна троянда, пудра та тепла ваніль.</p>
+          <div class="price"><span>1 890 ₴</span><span class="plus">+</span></div>
+        </div>
+      </div>
+
+      <div class="product" data-name="Abyss">
+        <div class="product-visual">
+          <img src="./bottle-2.png" alt="Abyss">
+        </div>
+        <div class="product-info">
+          <small>Унісекс · 100 мл</small>
+          <h3>Abyss</h3>
+          <p>Глибока синя нота, бергамот і амбра.</p>
+          <div class="price"><span>2 190 ₴</span><span class="plus">+</span></div>
+        </div>
+      </div>
+
+      <div class="product" data-name="Great">
+        <div class="product-visual">
+          <img src="./bottle-3.png" alt="Great">
+        </div>
+        <div class="product-info">
+          <small>Чоловічий · 100 мл</small>
+          <h3>Great</h3>
+          <p>Дерево, спеції та темна шкіра.</p>
+          <div class="price"><span>1 990 ₴</span><span class="plus">+</span></div>
+        </div>
+      </div>
+
+      <div class="product" data-name="Набір Signature">
+        <div class="product-visual">
+          <img src="./bottles.png" alt="Набір Signature">
+        </div>
+        <div class="product-info">
+          <small>Подарунковий набір</small>
+          <h3>Signature</h3>
+          <p>Усі три аромати в одній коробці.</p>
+          <div class="price"><span>5 490 ₴</span><span class="plus">+</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section story" id="story">
+    <div class="story-image">
+      <a class="logo story-logo" href="#top">N<span class="color">O</span><span class="color">I</span>R</a>
+    </div>
+    <div class="story-copy">
+      <div class="eyebrow">Наша історія</div>
+      <h2>Тиха розкіш<br>в кожній краплі</h2>
+      <p>NOIR починався з маленької майстерні та однієї ідеї: аромат має розповідати історію людини ще до того, як вона
+        щось скаже. Ми обираємо рідкісні інгредієнти та не поспішаємо з жодним флаконом.</p>
+      <a class="btn" href="#collection">Обрати свій аромат</a>
+    </div>
+  </section>
+
+  <section class="newsletter" id="contacts">
+    <h2>Будь першим</h2>
+    <p>Підпишись і дізнавайся про нові аромати та закриті розпродажі.</p>
+    <div class="signup">
+      <input type="text" id="email" placeholder="Твоя електронна пошта">
+      <button id="signupBtn">ПІДПИСАТИСЬ</button>
+    </div>
+  </section>
+
+  <footer>
+    <a class="logo">N<span>O</span>IR</a>
+    <span>© 2026 NOIR PARFUMS</span>
+    <span>Зроблено для тих, хто відчуває більше</span>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
